@@ -1,0 +1,16 @@
+    <section id="finance" class="section-space section-alt">
+      <div class="container">
+        <div class="section-heading text-center reveal"><p class="section-eyebrow">FLEXIBLE PAYMENT PLANS</p><h2 class="section-title">MAKE YOUR DREAM CAR <span>AFFORDABLE</span></h2></div>
+        <div class="row g-4 mb-5" id="financeGrid"></div>
+        <div class="finance-calculator reveal">
+          <div class="row align-items-center g-4"><div class="col-lg-7">
+            <h3><i class="bi bi-calculator"></i> Finance Calculator</h3><div class="row g-3">
+              <div class="col-md-6"><label>Vehicle price</label><input id="vehiclePrice" type="number" value="5000000" min="0"></div>
+              <div class="col-md-6"><label>Down payment</label><input id="downPayment" type="number" value="1000000" min="0"></div>
+              <div class="col-md-6"><label>Duration (months)</label><input id="loanMonths" type="number" value="48" min="1"></div>
+              <div class="col-md-6"><label>Annual interest rate (%)</label><input id="interestRate" type="number" value="9.5" min="0" step="0.1"></div>
+            </div><button id="calculateFinance" class="btn-gold mt-4">Calculate Estimate</button>
+          </div><div class="col-lg-5"><div class="estimate-box"><p>Estimated monthly installment</p><strong id="monthlyEstimate">PKR 98,771</strong><small>Estimate only; final terms depend on the financial institution.</small></div></div></div>
+        </div>
+      </div>
+    </section>

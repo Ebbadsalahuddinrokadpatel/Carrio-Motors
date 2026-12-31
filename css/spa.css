@@ -1,0 +1,31 @@
+#main-content {
+  min-height: 60vh;
+  transition: opacity 0.2s ease;
+}
+
+#main-content > .section-space:first-child {
+  padding-top: 140px;
+}
+
+#main-content > .hero-section:first-child + .section-space {
+  padding-top: 110px;
+}
+
+.page-loading {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--grey);
+}
+
+.page-loading .spinner-border {
+  color: var(--gold);
+}
+
+@media (max-width: 767px) {
+  #main-content > .section-space:first-child {
+    padding-top: 110px;
+  }
+}

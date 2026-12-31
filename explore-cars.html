@@ -1,0 +1,17 @@
+    <section id="cars" class="section-space section-alt">
+      <div class="container-fluid px-lg-5">
+        <div class="section-heading text-center reveal"><p class="section-eyebrow">EXPLORE THE COLLECTION</p><h2 class="section-title">PREMIUM <span>CAR COLLECTION</span></h2></div>
+        <div class="collection-toolbar reveal">
+          <div class="brand-filters" id="brandFilters">
+            <button class="filter-btn active" data-brand="All">All Cars</button>
+            <button class="filter-btn" data-brand="BMW">BMW</button><button class="filter-btn" data-brand="Audi">Audi</button><button class="filter-btn" data-brand="Hyundai">Hyundai</button><button class="filter-btn" data-brand="Jeep">Jeep</button><button class="filter-btn" data-brand="Suzuki">Suzuki</button><button class="filter-btn" data-brand="Kia">Kia</button><button class="filter-btn" data-brand="MG">MG</button>
+          </div>
+          <div class="search-sort">
+            <div class="search-box"><i class="bi bi-search"></i><input id="carSearch" type="search" placeholder="Search model or brand"></div>
+            <select id="sortCars" aria-label="Sort cars"><option value="default">Sort by</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Model Name</option></select>
+          </div>
+        </div>
+        <div id="ajaxStatus" class="ajax-status"><div class="spinner-border text-warning" role="status"></div><span>Loading premium inventory...</span></div>
+        <div id="carsGrid" class="row g-4"></div>
+      </div>
+    </section>

@@ -8,8 +8,16 @@ SETUP
 
 IMPORTANT: The jQuery AJAX inventory loader requests js/cars.json. Browsers commonly block local AJAX requests when index.html is opened directly with file://. Live Server is required for AJAX to work correctly.
 
+SPA PAGES
+The main index.html keeps the navbar, footer, shared ticker, purchase box, and modals.
+home.html, about.html, brands.html, performance.html, explore-cars.html, warranty.html,
+finance.html, gallery.html, and contact.html contain only page sections. The site requests
+these fragments with jQuery $.ajax() and displays them in #main-content without a full-page
+navigation. Use the navbar or browser Back/Forward buttons to switch sections.
+
 FEATURES
-- Responsive premium single-page dealership design
+- Responsive premium single-page dealership design with nine AJAX-loaded HTML sections
+- jQuery navigation, active links, loading indicator, and browser Back/Forward support
 - 84 cars across 7 brands, loaded through jQuery $.ajax() from js/cars.json
 - Brand and category filtering, search, sorting, and detailed Bootstrap modal
 - Animated statistics, scroll reveals, navigation interactions, finance calculator
